@@ -188,6 +188,39 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3819060046868310838, guid: 3bd100ac4bd20a8478082a74f6ad39bb, type: 3}
   m_PrefabInstance: {fileID: 1256604783910327053}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &460878873 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1275720194308744615, guid: 3bd100ac4bd20a8478082a74f6ad39bb, type: 3}
+  m_PrefabInstance: {fileID: 1256604783910327053}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b41f1e275855f0b45bd57c1f4250bc4c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Player.PlayerHealth
+--- !u!114 &460878876 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2906139293670378071, guid: 3bd100ac4bd20a8478082a74f6ad39bb, type: 3}
+  m_PrefabInstance: {fileID: 1256604783910327053}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ee92f64e62793e4ab16c1f1442cd76c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Player.FuelSystem
+--- !u!114 &460878877 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 837327742272318465, guid: 3bd100ac4bd20a8478082a74f6ad39bb, type: 3}
+  m_PrefabInstance: {fileID: 1256604783910327053}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afd1fab49742ae644bd274ae7f789934, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Player.ScoreTracker
 --- !u!1 &481954280
 GameObject:
   m_ObjectHideFlags: 0
@@ -330,6 +363,78 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1174206674}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1351830679
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1351830682}
+  - component: {fileID: 1351830681}
+  - component: {fileID: 1351830680}
+  m_Layer: 0
+  m_Name: GameUI
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1351830680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351830679}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 151dd6d3d81364c48af1d41530014924, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.UI.GameUIController
+  carController: {fileID: 460878867}
+  playerHealth: {fileID: 460878873}
+  fuelSystem: {fileID: 460878876}
+  scoreTracker: {fileID: 460878877}
+--- !u!114 &1351830681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351830679}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.UIElements.UIDocument
+  m_PanelSettings: {fileID: 11400000, guid: 8948d49c5b99461488eb7c399db55578, type: 2}
+  m_ParentUI: {fileID: 0}
+  sourceAsset: {fileID: 9197481963319205126, guid: 6f45f74d950bcc44b9829be101ff9e78, type: 3}
+  m_SortingOrder: 0
+  m_Position: 0
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 1920
+  m_WorldSpaceHeight: 1080
+  m_PivotReferenceSize: 0
+  m_Pivot: 0
+  m_WorldSpaceCollider: {fileID: 0}
+--- !u!4 &1351830682
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351830679}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -612,3 +717,4 @@ SceneRoots:
   - {fileID: 421541173}
   - {fileID: 1174206676}
   - {fileID: 572837069}
+  - {fileID: 1351830682}

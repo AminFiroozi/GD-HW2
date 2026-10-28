@@ -29,8 +29,8 @@ namespace Game.Player
 
             if (shakeTimeRemaining > 0f)
             {
-                shakeTimeRemaining -= Time.deltaTime;
-                Vector3 shakeOffset = Random.insideUnitSphere * shakeMagnitude * (shakeTimeRemaining / shakeDuration);
+                shakeTimeRemaining -= Time.unscaledDeltaTime;
+                Vector3 shakeOffset = Random.insideUnitSphere * shakeMagnitude * Mathf.Max(0f, shakeTimeRemaining / shakeDuration);
                 transform.position += shakeOffset;
             }
 
