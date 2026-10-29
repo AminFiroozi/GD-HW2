@@ -9,8 +9,12 @@ namespace Game.Player
         [SerializeField] private int laneCount = 3;
         [SerializeField] private float laneChangeSpeed = 10f;
         [SerializeField] private float forwardSpeed = 12f;
+        [SerializeField] private float manualSpeedOffsetLimit = 6f;
+        [SerializeField] private float manualSpeedChangeRate = 10f;
+        [SerializeField] private float globalMinSpeed = 6f;
+        [SerializeField] private float globalMaxSpeed = 34f;
 
-        public float ForwardSpeed => forwardSpeed;
+        public float ForwardSpeed => Mathf.Clamp(forwardSpeed + manualSpeedOffset, globalMinSpeed, globalMaxSpeed);
         public int CurrentLane => currentLane;
 
         public void SetForwardSpeed(float speed)
@@ -21,6 +25,7 @@ namespace Game.Player
         private InputReader inputReader;
         private int currentLane;
         private float targetX;
+        private float manualSpeedOffset;
 
         private void Awake()
         {
@@ -67,9 +72,20 @@ namespace Game.Player
 
         private void Update()
         {
+            if (inputReader.SpeedUpHeld)
+            {
+                manualSpeedOffset += manualSpeedChangeRate * Time.deltaTime;
+            }
+            else if (inputReader.SpeedDownHeld)
+            {
+                manualSpeedOffset -= manualSpeedChangeRate * Time.deltaTime;
+            }
+
+            manualSpeedOffset = Mathf.Clamp(manualSpeedOffset, -manualSpeedOffsetLimit, manualSpeedOffsetLimit);
+
             Vector3 position = transform.position;
             position.x = Mathf.Lerp(position.x, targetX, 1f - Mathf.Exp(-laneChangeSpeed * Time.deltaTime));
-            position.z += forwardSpeed * Time.deltaTime;
+            position.z += ForwardSpeed * Time.deltaTime;
             transform.position = position;
         }
     }
