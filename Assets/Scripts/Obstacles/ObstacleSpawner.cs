@@ -15,6 +15,11 @@ namespace Game.Obstacles
         [SerializeField] private float spawnAheadDistance = 60f;
         [SerializeField] private float despawnBehindDistance = 20f;
 
+        public void SetSpawnInterval(float interval)
+        {
+            spawnInterval = interval;
+        }
+
         private ObjectPool<StaticObstacleCar> staticPool;
         private ObjectPool<MovingObstacleCar> movingPool;
         private readonly List<ObstacleCar> activeObstacles = new List<ObstacleCar>();
