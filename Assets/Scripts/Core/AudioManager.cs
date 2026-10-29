@@ -31,7 +31,10 @@ namespace Game.Core
 
         private void OnEnable()
         {
-            GameManager.Instance.StateChanged += OnStateChanged;
+            if (GameManager.Instance != null)
+            {
+                GameManager.Instance.StateChanged += OnStateChanged;
+            }
         }
 
         private void OnDisable()
@@ -44,7 +47,10 @@ namespace Game.Core
 
         private void Start()
         {
-            OnStateChanged(GameManager.Instance.CurrentState);
+            if (GameManager.Instance != null)
+            {
+                OnStateChanged(GameManager.Instance.CurrentState);
+            }
         }
 
         private void OnStateChanged(GameState state)

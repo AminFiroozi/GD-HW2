@@ -112,6 +112,7 @@ GameObject:
   - component: {fileID: 831506672722679330}
   - component: {fileID: 2811834551055616578}
   - component: {fileID: 4426801946165467316}
+  - component: {fileID: 6014716419757721610}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -171,10 +172,6 @@ MonoBehaviour:
   laneCount: 3
   laneChangeSpeed: 10
   forwardSpeed: 12
-  manualSpeedOffsetLimit: 6
-  manualSpeedChangeRate: 10
-  globalMinSpeed: 6
-  globalMaxSpeed: 34
 --- !u!65 &5037674177478570208
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -444,6 +441,18 @@ MonoBehaviour:
   maxSpeed: 28
   minPitch: 0.8
   maxPitch: 1.6
+--- !u!114 &6014716419757721610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2240436696669278760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69917be832ddf0942a657734602d15d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Player.CollisionAudio
 --- !u!1 &2769937153082173744
 GameObject:
   m_ObjectHideFlags: 0
