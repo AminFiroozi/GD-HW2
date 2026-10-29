@@ -3,6 +3,7 @@ using UnityEngine;
 namespace Game.Player
 {
     [RequireComponent(typeof(InputReader))]
+    [RequireComponent(typeof(PlayerHealth))]
     public class CarController : MonoBehaviour
     {
         [SerializeField] private float laneWidth = 3f;
@@ -23,6 +24,7 @@ namespace Game.Player
         }
 
         private InputReader inputReader;
+        private PlayerHealth playerHealth;
         private int currentLane;
         private float targetX;
         private float manualSpeedOffset;
@@ -30,6 +32,7 @@ namespace Game.Player
         private void Awake()
         {
             inputReader = GetComponent<InputReader>();
+            playerHealth = GetComponent<PlayerHealth>();
             currentLane = laneCount / 2;
             targetX = LaneToX(currentLane);
         }
@@ -38,12 +41,19 @@ namespace Game.Player
         {
             inputReader.MoveLeftPressed += OnMoveLeft;
             inputReader.MoveRightPressed += OnMoveRight;
+            playerHealth.LivesChanged += OnCollision;
         }
 
         private void OnDisable()
         {
             inputReader.MoveLeftPressed -= OnMoveLeft;
             inputReader.MoveRightPressed -= OnMoveRight;
+            playerHealth.LivesChanged -= OnCollision;
+        }
+
+        private void OnCollision(int lives)
+        {
+            manualSpeedOffset = -manualSpeedOffsetLimit;
         }
 
         private void OnMoveLeft()
