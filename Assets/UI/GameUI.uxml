@@ -1,0 +1,34 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:Style src="GameUI.uss" />
+    <ui:VisualElement name="root" class="root">
+        <ui:VisualElement name="hud" class="hud">
+            <ui:Label name="speed-label" text="Speed: 0" class="hud-label" />
+            <ui:Label name="score-label" text="Score: 0" class="hud-label" />
+            <ui:Label name="high-score-label" text="Best: 0" class="hud-label" />
+            <ui:Label name="lives-label" text="Lives: 3" class="hud-label" />
+            <ui:VisualElement name="fuel-bar-background" class="fuel-bar-background">
+                <ui:VisualElement name="fuel-bar-fill" class="fuel-bar-fill" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="main-menu" class="panel">
+            <ui:Label text="Endless Night Drive" class="title" />
+            <ui:Button name="start-button" text="Start" class="menu-button" />
+            <ui:Button name="quit-button" text="Quit" class="menu-button" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="pause-menu" class="panel">
+            <ui:Label text="Paused" class="title" />
+            <ui:Button name="resume-button" text="Resume" class="menu-button" />
+            <ui:Button name="restart-button-pause" text="Restart" class="menu-button" />
+            <ui:Button name="main-menu-button" text="Main Menu" class="menu-button" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="game-over-screen" class="panel">
+            <ui:Label text="Game Over" class="title" />
+            <ui:Label name="final-score-label" text="Score: 0" class="subtitle" />
+            <ui:Label name="final-high-score-label" text="Best: 0" class="subtitle" />
+            <ui:Button name="restart-button-gameover" text="Restart" class="menu-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
