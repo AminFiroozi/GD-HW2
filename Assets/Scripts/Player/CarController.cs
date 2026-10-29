@@ -1,0 +1,71 @@
+using UnityEngine;
+
+namespace Game.Player
+{
+    [RequireComponent(typeof(InputReader))]
+    public class CarController : MonoBehaviour
+    {
+        [SerializeField] private float laneWidth = 3f;
+        [SerializeField] private int laneCount = 3;
+        [SerializeField] private float laneChangeSpeed = 10f;
+        [SerializeField] private float forwardSpeed = 12f;
+
+        public float ForwardSpeed => forwardSpeed;
+        public int CurrentLane => currentLane;
+
+        private InputReader inputReader;
+        private int currentLane;
+        private float targetX;
+
+        private void Awake()
+        {
+            inputReader = GetComponent<InputReader>();
+            currentLane = laneCount / 2;
+            targetX = LaneToX(currentLane);
+        }
+
+        private void OnEnable()
+        {
+            inputReader.MoveLeftPressed += OnMoveLeft;
+            inputReader.MoveRightPressed += OnMoveRight;
+        }
+
+        private void OnDisable()
+        {
+            inputReader.MoveLeftPressed -= OnMoveLeft;
+            inputReader.MoveRightPressed -= OnMoveRight;
+        }
+
+        private void OnMoveLeft()
+        {
+            if (currentLane > 0)
+            {
+                currentLane--;
+                targetX = LaneToX(currentLane);
+            }
+        }
+
+        private void OnMoveRight()
+        {
+            if (currentLane < laneCount - 1)
+            {
+                currentLane++;
+                targetX = LaneToX(currentLane);
+            }
+        }
+
+        private float LaneToX(int lane)
+        {
+            float offset = lane - (laneCount - 1) / 2f;
+            return offset * laneWidth;
+        }
+
+        private void Update()
+        {
+            Vector3 position = transform.position;
+            position.x = Mathf.Lerp(position.x, targetX, 1f - Mathf.Exp(-laneChangeSpeed * Time.deltaTime));
+            position.z += forwardSpeed * Time.deltaTime;
+            transform.position = position;
+        }
+    }
+}
