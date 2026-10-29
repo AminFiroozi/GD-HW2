@@ -6,6 +6,12 @@ namespace Game.Items
     public class Coin : PickupItem
     {
         [SerializeField] private int value = 1;
+        [SerializeField] private float spinSpeed = 180f;
+
+        private void Update()
+        {
+            transform.Rotate(0f, 0f, spinSpeed * Time.deltaTime, Space.Self);
+        }
 
         protected override void ApplyEffect(CarController player)
         {
