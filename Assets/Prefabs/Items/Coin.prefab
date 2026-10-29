@@ -104,7 +104,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f245b79c892291744bb2f5a27a515b26, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Items.Coin
+  pickupEffectPrefab: {fileID: 647892437415095685, guid: f5e77e4c779ef744e8b9394be5d7566e, type: 3}
   value: 1
+  spinSpeed: 180
 --- !u!65 &5300726885453548224
 BoxCollider:
   m_ObjectHideFlags: 0
