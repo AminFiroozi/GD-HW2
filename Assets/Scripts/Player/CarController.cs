@@ -13,6 +13,11 @@ namespace Game.Player
         public float ForwardSpeed => forwardSpeed;
         public int CurrentLane => currentLane;
 
+        public void SetForwardSpeed(float speed)
+        {
+            forwardSpeed = speed;
+        }
+
         private InputReader inputReader;
         private int currentLane;
         private float targetX;
