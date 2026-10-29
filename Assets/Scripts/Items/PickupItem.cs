@@ -6,6 +6,8 @@ namespace Game.Items
 {
     public abstract class PickupItem : Interactable
     {
+        [SerializeField] private ParticleSystem pickupEffectPrefab;
+
         protected override void OnTriggerEnter(Collider other)
         {
             base.OnTriggerEnter(other);
@@ -14,6 +16,12 @@ namespace Game.Items
         protected override void OnPlayerInteract(CarController player)
         {
             ApplyEffect(player);
+
+            if (pickupEffectPrefab != null)
+            {
+                Object.Instantiate(pickupEffectPrefab, transform.position, Quaternion.identity);
+            }
+
             gameObject.SetActive(false);
         }
 
