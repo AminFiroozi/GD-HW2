@@ -10,7 +10,7 @@ namespace Game.Core
 
         public event Action<GameState> StateChanged;
 
-        public GameState CurrentState { get; private set; } = GameState.Playing;
+        public GameState CurrentState { get; private set; } = GameState.Menu;
 
         private void Awake()
         {
@@ -21,6 +21,7 @@ namespace Game.Core
             }
 
             Instance = this;
+            Time.timeScale = 0f;
         }
 
         public void StartGame()
@@ -45,12 +46,13 @@ namespace Game.Core
 
         public void EndGame()
         {
+            Time.timeScale = 0f;
             SetState(GameState.GameOver);
         }
 
         public void ReturnToMenu()
         {
-            Time.timeScale = 1f;
+            Time.timeScale = 0f;
             SetState(GameState.Menu);
         }
 
