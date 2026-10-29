@@ -17,6 +17,7 @@ namespace Game.Core
         [SerializeField] private float baseSpawnInterval = 15f;
         [SerializeField] private float minSpawnInterval = 6f;
         [SerializeField] private float intervalReductionPerMeter = 0.02f;
+        [SerializeField] private float graceDistance = 20f;
 
         private float startZ;
 
@@ -32,11 +33,12 @@ namespace Game.Core
             if (player == null) return;
 
             DistanceTraveled = Mathf.Max(0f, player.position.z - startZ);
+            float rampDistance = Mathf.Max(0f, DistanceTraveled - graceDistance);
 
-            float speed = Mathf.Min(maxSpeed, baseSpeed + DistanceTraveled * speedPerMeter);
+            float speed = Mathf.Min(maxSpeed, baseSpeed + rampDistance * speedPerMeter);
             carController.SetForwardSpeed(speed);
 
-            float interval = Mathf.Max(minSpawnInterval, baseSpawnInterval - DistanceTraveled * intervalReductionPerMeter);
+            float interval = Mathf.Max(minSpawnInterval, baseSpawnInterval - rampDistance * intervalReductionPerMeter);
             obstacleSpawner.SetSpawnInterval(interval);
         }
     }
