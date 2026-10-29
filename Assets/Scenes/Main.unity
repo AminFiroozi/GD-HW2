@@ -835,6 +835,66 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1652285270
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1652285272}
+  - component: {fileID: 1652285271}
+  m_Layer: 0
+  m_Name: RoadsideDecorator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1652285271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1652285270}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13e200009e06ba344823d9c585ea18a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Environment.RoadsideDecorator
+  player: {fileID: 460878872}
+  decorationPrefabs:
+  - {fileID: 264700301838236591, guid: 65c4bc2da6ccb9c4e8e3c0e96d7c3ad0, type: 3}
+  - {fileID: 6010322404309596556, guid: 2845802217e35494b85cbf2ec5264b9d, type: 3}
+  - {fileID: 2793848425016966788, guid: a3067396fa3e9744d829d4af4264a3d9, type: 3}
+  - {fileID: 7883145320796041713, guid: bb50ada91ecc4e149a7058571a1ad398, type: 3}
+  - {fileID: 1290237097554522757, guid: 004ad1b94566d3e48b8bfabc5bc2e54d, type: 3}
+  - {fileID: 8207695291981374590, guid: d970025b8d5bf3344a4e1902dee55636, type: 3}
+  - {fileID: 1269647359531899498, guid: 25831125ba95d9e478ebc1bedc238f34, type: 3}
+  - {fileID: 4206753633693447287, guid: 223986297e40da0409cfbcb725818da5, type: 3}
+  minSpacing: 6
+  maxSpacing: 14
+  minLateralOffset: 7
+  maxLateralOffset: 22
+  aheadDistance: 80
+  behindDistance: 20
+--- !u!4 &1652285272
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1652285270}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1926934820
 GameObject:
   m_ObjectHideFlags: 0
@@ -1126,3 +1186,4 @@ SceneRoots:
   - {fileID: 23501389}
   - {fileID: 1926934822}
   - {fileID: 540126845}
+  - {fileID: 1652285272}

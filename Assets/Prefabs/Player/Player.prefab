@@ -172,6 +172,10 @@ MonoBehaviour:
   laneCount: 3
   laneChangeSpeed: 10
   forwardSpeed: 12
+  manualSpeedOffsetLimit: 6
+  manualSpeedChangeRate: 10
+  globalMinSpeed: 6
+  globalMaxSpeed: 34
 --- !u!65 &5037674177478570208
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -309,12 +313,12 @@ MonoBehaviour:
   underglowStripRenderer: {fileID: 7546171520469011530}
   minSpeed: 12
   maxSpeed: 28
-  headlightIntensity: 4
+  headlightIntensity: 6
   underglowMinIntensity: 1.5
-  underglowMaxIntensity: 10
+  underglowMaxIntensity: 16
   underglowColor: {r: 0.2, g: 0.6, b: 1, a: 1}
   stripEmissionMin: 0.5
-  stripEmissionMax: 6
+  stripEmissionMax: 10
 --- !u!114 &831506672722679330
 MonoBehaviour:
   m_ObjectHideFlags: 0
