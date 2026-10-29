@@ -62,4 +62,15 @@
     height: 50px;
     font-size: 24px;
     margin-bottom: 12px;
+    background-color: rgb(230, 230, 230);
+    transition-property: background-color, scale;
+    transition-duration: 0.12s;
+}
+
+.menu-button:hover {
+    background-color: rgb(255, 200, 60);
+}
+
+.menu-button:active {
+    scale: 0.95 0.95;
 }
