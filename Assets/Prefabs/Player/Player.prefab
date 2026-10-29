@@ -14,6 +14,8 @@ GameObject:
   - component: {fileID: 5037674177478570208}
   - component: {fileID: 213706453508964458}
   - component: {fileID: 1275720194308744615}
+  - component: {fileID: 837327742272318465}
+  - component: {fileID: 2906139293670378071}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -129,6 +131,33 @@ MonoBehaviour:
   carRenderer: {fileID: 3185093318415503678}
   flashDuration: 0.3
   hitColor: {r: 1, g: 0, b: 0, a: 1}
+--- !u!114 &837327742272318465
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2240436696669278760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afd1fab49742ae644bd274ae7f789934, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Player.ScoreTracker
+--- !u!114 &2906139293670378071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2240436696669278760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ee92f64e62793e4ab16c1f1442cd76c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Player.FuelSystem
+  maxFuel: 100
+  drainPerSecond: 2
+  refuelAmount: 30
 --- !u!1001 &6446854265583938434
 PrefabInstance:
   m_ObjectHideFlags: 0
