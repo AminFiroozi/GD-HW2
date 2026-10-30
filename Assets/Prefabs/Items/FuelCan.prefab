@@ -104,6 +104,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 612a3e6711516634884b1b4ca5ca1c2f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game.Items.FuelCan
+  pickupEffectPrefab: {fileID: 647892437415095685, guid: f5e77e4c779ef744e8b9394be5d7566e, type: 3}
 --- !u!65 &2635203642353501162
 BoxCollider:
   m_ObjectHideFlags: 0
