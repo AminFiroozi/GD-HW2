@@ -14,7 +14,7 @@ All third-party assets used in this project are free and licensed CC0
 
 ## Poly Haven (polyhaven.com) - CC0
 
-- dikhololo_night HDRI - night skybox
+- kloppenheim_02_puresky HDRI - night skybox
 
 ## Juhani Junkala / SubspaceAudio (opengameart.org) - CC0
 
