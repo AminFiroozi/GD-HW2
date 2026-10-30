@@ -895,6 +895,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1687097915
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1687097917}
+  - component: {fileID: 1687097916}
+  m_Layer: 0
+  m_Name: CityDecorator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1687097916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1687097915}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13e200009e06ba344823d9c585ea18a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Environment.RoadsideDecorator
+  player: {fileID: 460878872}
+  decorationPrefabs:
+  - {fileID: 7173832015088110947, guid: 2c7fcf8dd69af3044b1158e61dc511c5, type: 3}
+  - {fileID: 4361746644457104597, guid: cca10c30660561e41bbeb16aeae35319, type: 3}
+  - {fileID: 4069274811748678992, guid: 693e385d58ee946438bdaac13709eedc, type: 3}
+  - {fileID: 4389338532387932715, guid: 73f918af2f8573a45a9873326345d4aa, type: 3}
+  - {fileID: 8124231346958365403, guid: a0ed10b3f1c070d40b2ced0aebfb4201, type: 3}
+  minSpacing: 16
+  maxSpacing: 30
+  minLateralOffset: 28
+  maxLateralOffset: 55
+  aheadDistance: 110
+  behindDistance: 30
+--- !u!4 &1687097917
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1687097915}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1926934820
 GameObject:
   m_ObjectHideFlags: 0
@@ -1187,3 +1244,4 @@ SceneRoots:
   - {fileID: 1926934822}
   - {fileID: 540126845}
   - {fileID: 1652285272}
+  - {fileID: 1687097917}
