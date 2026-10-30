@@ -8,6 +8,7 @@ All third-party assets used in this project are free and licensed CC0
 - Car Kit - player and obstacle car models (race, sedan, taxi, suv, hatchback-sports, sedan-sports, police)
 - Racing Kit - road segment model, barrier model, light post model
 - Nature Kit - roadside tree and rock models
+- City Kit (Commercial) - roadside skyscraper models
 
 - Sci-fi Sounds - engine loop sound effect
 - Impact Sounds - collision sound effect
