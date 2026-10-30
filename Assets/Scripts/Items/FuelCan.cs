@@ -12,6 +12,11 @@ namespace Game.Items
             {
                 fuel.Refuel();
             }
+
+            if (Game.Core.AudioManager.Instance != null)
+            {
+                Game.Core.AudioManager.Instance.PlaySfx(Game.Core.AudioManager.Instance.FuelPickupClip);
+            }
         }
     }
 }

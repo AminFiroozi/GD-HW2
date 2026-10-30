@@ -20,6 +20,11 @@ namespace Game.Items
             {
                 score.AddScore(value);
             }
+
+            if (Game.Core.AudioManager.Instance != null)
+            {
+                Game.Core.AudioManager.Instance.PlaySfx(Game.Core.AudioManager.Instance.CoinPickupClip);
+            }
         }
     }
 }

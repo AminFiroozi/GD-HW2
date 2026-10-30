@@ -8,6 +8,14 @@ All third-party assets used in this project are free and licensed CC0
 - Car Kit - player and obstacle car models (race, sedan, taxi, suv)
 - Racing Kit - road segment model, barrier model, light post model
 
+- Sci-fi Sounds - engine loop sound effect
+- Impact Sounds - collision sound effect
+- Interface Sounds - coin and fuel pickup sound effects
+
 ## Poly Haven (polyhaven.com) - CC0
 
 - dikhololo_night HDRI - night skybox
+
+## Juhani Junkala / SubspaceAudio (opengameart.org) - CC0
+
+- Retro Game Music Pack - gameplay and menu background music
